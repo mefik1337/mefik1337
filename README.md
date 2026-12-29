@@ -22,6 +22,7 @@ Hi, I'm Mateusz, a full-stack engineer from Poland with 6+ years of experience t
   <img src="assets/stack/tailwind-css.svg" height="38" alt="Tailwind CSS">
   <img src="assets/stack/react-native.svg" height="38" alt="React Native">
   <img src="assets/stack/telegram-mini-apps.svg" height="38" alt="Telegram Mini Apps">
+  <img src="assets/stack/swiftui.svg" height="38" alt="SwiftUI">
 </p>
 
 **Backend**
@@ -31,7 +32,9 @@ Hi, I'm Mateusz, a full-stack engineer from Poland with 6+ years of experience t
   <img src="assets/stack/express.svg" height="38" alt="Express">
   <img src="assets/stack/python.svg" height="38" alt="Python">
   <img src="assets/stack/fastapi.svg" height="38" alt="FastAPI">
+  <img src="assets/stack/pydantic.svg" height="38" alt="Pydantic">
   <img src="assets/stack/postgresql.svg" height="38" alt="PostgreSQL">
+  <img src="assets/stack/pgvector.svg" height="38" alt="pgvector">
   <img src="assets/stack/redis.svg" height="38" alt="Redis">
   <img src="assets/stack/drizzle-orm.svg" height="38" alt="Drizzle ORM">
 </p>
@@ -40,6 +43,9 @@ Hi, I'm Mateusz, a full-stack engineer from Poland with 6+ years of experience t
 
 <p>
   <img src="assets/stack/langchain.svg" height="38" alt="LangChain">
+  <img src="assets/stack/langgraph.svg" height="38" alt="LangGraph">
+  <img src="assets/stack/langsmith.svg" height="38" alt="LangSmith">
+  <img src="assets/stack/openrouter.svg" height="38" alt="OpenRouter">
   <img src="assets/stack/mcp.svg" height="38" alt="MCP">
   <img src="assets/stack/claude-code.svg" height="38" alt="Claude Code">
 </p>
@@ -52,6 +58,7 @@ Hi, I'm Mateusz, a full-stack engineer from Poland with 6+ years of experience t
   <img src="assets/stack/nginx.svg" height="38" alt="Nginx">
   <img src="assets/stack/hetzner.svg" height="38" alt="Hetzner">
   <img src="assets/stack/jest.svg" height="38" alt="Jest">
+  <img src="assets/stack/pytest.svg" height="38" alt="pytest">
 </p>
 
 **Web3**
