@@ -15,42 +15,52 @@ Hi, I'm Mateusz, a full-stack engineer from Poland with 6+ years of experience t
 
 **Frontend and mobile**
 
-<img src="assets/stack/react.svg" height="38" alt="React">
-<img src="assets/stack/next-js.svg" height="38" alt="Next.js">
-<img src="assets/stack/typescript.svg" height="38" alt="TypeScript">
-<img src="assets/stack/tailwind-css.svg" height="38" alt="Tailwind CSS">
-<img src="assets/stack/react-native.svg" height="38" alt="React Native">
-<img src="assets/stack/telegram-mini-apps.svg" height="38" alt="Telegram Mini Apps">
+<p>
+  <img src="assets/stack/react.svg" height="38" alt="React">
+  <img src="assets/stack/next-js.svg" height="38" alt="Next.js">
+  <img src="assets/stack/typescript.svg" height="38" alt="TypeScript">
+  <img src="assets/stack/tailwind-css.svg" height="38" alt="Tailwind CSS">
+  <img src="assets/stack/react-native.svg" height="38" alt="React Native">
+  <img src="assets/stack/telegram-mini-apps.svg" height="38" alt="Telegram Mini Apps">
+</p>
 
 **Backend**
 
-<img src="assets/stack/node-js.svg" height="38" alt="Node.js">
-<img src="assets/stack/express.svg" height="38" alt="Express">
-<img src="assets/stack/python.svg" height="38" alt="Python">
-<img src="assets/stack/fastapi.svg" height="38" alt="FastAPI">
-<img src="assets/stack/postgresql.svg" height="38" alt="PostgreSQL">
-<img src="assets/stack/redis.svg" height="38" alt="Redis">
-<img src="assets/stack/drizzle-orm.svg" height="38" alt="Drizzle ORM">
+<p>
+  <img src="assets/stack/node-js.svg" height="38" alt="Node.js">
+  <img src="assets/stack/express.svg" height="38" alt="Express">
+  <img src="assets/stack/python.svg" height="38" alt="Python">
+  <img src="assets/stack/fastapi.svg" height="38" alt="FastAPI">
+  <img src="assets/stack/postgresql.svg" height="38" alt="PostgreSQL">
+  <img src="assets/stack/redis.svg" height="38" alt="Redis">
+  <img src="assets/stack/drizzle-orm.svg" height="38" alt="Drizzle ORM">
+</p>
 
 **AI**
 
-<img src="assets/stack/langchain.svg" height="38" alt="LangChain">
-<img src="assets/stack/mcp.svg" height="38" alt="MCP">
-<img src="assets/stack/claude-code.svg" height="38" alt="Claude Code">
+<p>
+  <img src="assets/stack/langchain.svg" height="38" alt="LangChain">
+  <img src="assets/stack/mcp.svg" height="38" alt="MCP">
+  <img src="assets/stack/claude-code.svg" height="38" alt="Claude Code">
+</p>
 
 **Infrastructure and testing**
 
-<img src="assets/stack/docker.svg" height="38" alt="Docker">
-<img src="assets/stack/github-actions.svg" height="38" alt="GitHub Actions">
-<img src="assets/stack/nginx.svg" height="38" alt="Nginx">
-<img src="assets/stack/hetzner.svg" height="38" alt="Hetzner">
-<img src="assets/stack/jest.svg" height="38" alt="Jest">
+<p>
+  <img src="assets/stack/docker.svg" height="38" alt="Docker">
+  <img src="assets/stack/github-actions.svg" height="38" alt="GitHub Actions">
+  <img src="assets/stack/nginx.svg" height="38" alt="Nginx">
+  <img src="assets/stack/hetzner.svg" height="38" alt="Hetzner">
+  <img src="assets/stack/jest.svg" height="38" alt="Jest">
+</p>
 
 **Web3**
 
-<img src="assets/stack/viem.svg" height="38" alt="Viem">
-<img src="assets/stack/wagmi.svg" height="38" alt="Wagmi">
-<img src="assets/stack/ethers-js.svg" height="38" alt="Ethers.js">
+<p>
+  <img src="assets/stack/viem.svg" height="38" alt="Viem">
+  <img src="assets/stack/wagmi.svg" height="38" alt="Wagmi">
+  <img src="assets/stack/ethers-js.svg" height="38" alt="Ethers.js">
+</p>
 
 ## Featured project
 
